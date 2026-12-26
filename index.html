@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Khuta | سياسة الخصوصية — خُطى</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #e2e8f0; --muted: #a3b4c9; --accent: #2dd4bf; --border: #334155; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; }
+    main { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { border-bottom: 2px solid var(--accent); padding-bottom: 16px; margin-bottom: 24px; }
+    h1 { margin: 0 0 8px; font-size: 1.8rem; color: #f8fafc; }
+    h2 { margin: 28px 0 10px; font-size: 1.2rem; color: var(--accent); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; margin: 14px 0; }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--accent); }
+    .lang-toggle { display: flex; gap: 8px; margin-bottom: 20px; }
+    .lang-toggle button { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 8px 20px; font-size: 1rem; cursor: pointer; font-family: inherit; }
+    .lang-toggle button[aria-pressed="true"] { background: var(--accent); color: #0f172a; border-color: var(--accent); font-weight: 700; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="lang-toggle" aria-label="Language / اللغة">
+      <button type="button" id="btn-ar" aria-pressed="false">العربية</button>
+      <button type="button" id="btn-en" aria-pressed="true">English</button>
+    </nav>
+
+    <section id="lang-en" lang="en" dir="ltr">
+      <header>
+        <h1>Privacy Policy — Khuta</h1>
+        <p class="muted">Effective date: 2026-12-25 &nbsp;|&nbsp; Last updated: 2026-12-26 &nbsp;|&nbsp; Developer: Suhaib Hamdan &nbsp;|&nbsp; Contact: <a href="mailto:khuta.app1@gmail.com">khuta.app1@gmail.com</a></p>
+      </header>
+      <div class="card"><strong>Summary:</strong> Khuta works locally on your device with no developer server, no ads, and no tracking. Your data leaves the device only when you explicitly enable a feature that does so.</div>
+      <h2>1. Data stored locally</h2>
+      <p>Tasks, projects, notes, reminders, and attachments (photos, audio, and video) are stored in the app's private storage on your device using Room and DataStore, with system auto-backup disabled. The local database is not fully encrypted with an additional app-level cipher; optional per-note encryption is available for locked notes, and remotely uploaded backups are always password-encrypted. There are no ads, trackers, or third-party analytics, and no developer backend server.</p>
+      <h2>2. Camera, photos, video, and audio</h2>
+      <p>When you choose to take a photo or attach a photo, video, or voice recording, files are copied into the app's private storage on the device and displayed/played from there. They are not uploaded anywhere unless you put them in a backup yourself. The backup limit is 100 MB per file; larger files are skipped with a warning naming them. Attachments of locked notes are encrypted at rest together with the note lock and are decrypted only temporarily when you unlock the note, so an unencrypted (plain) backup carries them in their encrypted form. Notes locked before this protection existed may still hold plain attachments until you unlock them once, which migrates them to encrypted form; the app warns you before any unencrypted backup that includes such not-yet-migrated attachments.</p>
+      <h2>3. Biometric unlock and locked notes</h2>
+      <p>Biometric unlock for locked notes is optional and the password remains the fallback. The strong mode binds an Android Keystore key to strong biometric authentication for each decryption; the lighter mode is less strict and is enabled only with your explicit consent. Your biometric data never leaves your device and the app cannot access it.</p>
+      <h2>4. Microphone and voice input</h2>
+      <p>Attached voice recordings are stored locally only. Quick voice input uses the Android system speech-recognition service with an offline preference where the device supports it; however, the system provider may process audio off-device depending on your phone settings and provider. Khuta does not send recordings to developer servers.</p>
+      <h2>5. Local and folder backups</h2>
+      <p>You can export a backup to a file or folder you choose through the system file picker, password-encrypted (AES-256-GCM) or unencrypted by your choice with a warning. An unencrypted backup is readable by anyone who obtains the file, including any not-yet-migrated plain attachments of locked notes; locked-note attachments that are already encrypted stay encrypted inside it.</p>
+      <h2>6. Google Drive</h2>
+      <p>When you optionally enable it, the app requests only the drive.appdata scope to upload, download, and merge a password-encrypted backup archive; this is not live sync. Your Google account name and email are stored on your device to show the link status, and the access token stays in memory during the session only. You can delete the remote backup inside the app, unlink the account, and revoke the app's access entirely in your Google account settings.</p>
+      <h2>7. WebDAV</h2>
+      <p>When you enter your own WebDAV server, the encrypted backup is sent over HTTPS only to the address you specify, and your credentials are stored encrypted on your device. The server and its privacy policy are your and your provider's responsibility.</p>
+      <h2>8. AI with your own key</h2>
+      <p>AI features are optional and run with your own API key at Google Gemini or OpenAI. When you use them, the text needed for the request (such as a task title or description) is sent to the provider you chose under its privacy policy, with your in-app consent. Encrypted locked-note content is not sent. Your key is stored encrypted on your device and never reaches the developer.</p>
+      <h2>9. Children</h2>
+      <p>Khuta is a general productivity app not directed at children under 13, and it does not knowingly collect data from children. If you are a parent and believe your child entered data in the app, the data is local on the device and can be deleted inside the app or by uninstalling it; contact us with any question.</p>
+      <h2>10. Deletion and control of your data</h2>
+      <p>Permanently deleting a task or note, or emptying the trash, deletes its attachments from the device unless they are used elsewhere. Uninstalling the app deletes its local data. Remote backups on Drive, WebDAV, or in your folder remain until you delete them in the app or with the provider, and revoking Drive access in your Google account stops any future access. Contact: <a href="mailto:khuta.app1@gmail.com">khuta.app1@gmail.com</a>.</p>
+    </section>
+
+    <section id="lang-ar" lang="ar" dir="rtl" hidden>
+      <header>
+        <h1>سياسة الخصوصية — خُطى</h1>
+        <p class="muted">تاريخ السريان: 2026-12-25 &nbsp;|&nbsp; آخر تحديث: 2026-12-26 &nbsp;|&nbsp; المطوّر: Suhaib Hamdan &nbsp;|&nbsp; التواصل: <a href="mailto:khuta.app1@gmail.com" dir="ltr">khuta.app1@gmail.com</a></p>
+      </header>
+      <div class="card"><strong>الخلاصة:</strong> يعمل خُطى محليًا على جهازك، بلا خادم للمطوّر، وبلا إعلانات، وبلا تتبّع. ولا تغادر بياناتك الجهاز إلا عندما تفعّل بنفسك صراحةً ميزة تفعل ذلك.</div>
+      <h2>1. البيانات المحفوظة محليًا</h2>
+      <p>تُحفظ المهام والمشاريع والملاحظات والتذكيرات والمرفقات (الصور والصوت والفيديو) في تخزين التطبيق الخاص على جهازك باستخدام Room وDataStore، مع تعطيل النسخ الاحتياطي التلقائي للنظام. وقاعدة البيانات المحلية غير مشفرة بالكامل بشفرة إضافية على مستوى التطبيق؛ ويتوفر تشفير اختياري لكل ملاحظة على حدة في الملاحظات المقفلة، والنسخ الاحتياطية المرفوعة عن بُعد مشفرة دائمًا بكلمة مرور. لا إعلانات ولا أدوات تتبّع ولا تحليلات من أطراف ثالثة، ولا خادم خلفي للمطوّر.</p>
+      <h2>2. الكاميرا والصور والفيديو والصوت</h2>
+      <p>عندما تختار التقاط صورة أو إرفاق صورة أو فيديو أو تسجيل صوتي، تُنسخ الملفات إلى تخزين التطبيق الخاص على الجهاز وتُعرض وتُشغَّل منه. ولا تُرفع إلى أي مكان ما لم تضعها بنفسك في نسخة احتياطية. وحدّ النسخ الاحتياطي 100 ميغابايت للملف الواحد؛ والملفات الأكبر تُتخطى مع تحذير يذكر أسماءها. ومرفقات الملاحظات المقفلة مشفرة في التخزين مع قفل الملاحظة، ولا تُفكّ إلا مؤقتًا عند فتح الملاحظة، لذا تحملها النسخة الاحتياطية غير المشفرة بصورتها المشفرة. أما الملاحظات التي قُفلت قبل وجود هذه الحماية فقد تبقى مرفقاتها صريحة حتى تفتحها مرة واحدة فتُهاجَر إلى الصورة المشفرة؛ ويحذّرك التطبيق قبل أي نسخة احتياطية غير مشفرة تشمل مرفقات لم تُهاجَر بعد.</p>
+      <h2>3. الفتح بالبصمة والملاحظات المقفلة</h2>
+      <p>الفتح بالبصمة للملاحظات المقفلة اختياري، وتبقى كلمة المرور هي البديل الاحتياطي. والوضع القوي يربط مفتاح Android Keystore بمصادقة بصمة قوية عند كل فكّ تشفير؛ أما الوضع الأخف فأقل صرامة ولا يُفعَّل إلا بموافقتك الصريحة. وبيانات بصمتك لا تغادر جهازك أبدًا، ولا يستطيع التطبيق الوصول إليها.</p>
+      <h2>4. الميكروفون والإدخال الصوتي</h2>
+      <p>التسجيلات الصوتية المرفقة تُحفظ محليًا فقط. والإدخال الصوتي السريع يستخدم خدمة التعرف على الكلام في نظام Android مع تفضيل العمل دون اتصال حيث يدعم الجهاز ذلك؛ غير أن مقدّم خدمة النظام قد يعالج الصوت خارج الجهاز بحسب إعدادات هاتفك ومقدّم الخدمة. ولا يرسل خُطى التسجيلات إلى خوادم المطوّر.</p>
+      <h2>5. النسخ الاحتياطي المحلي وإلى مجلد</h2>
+      <p>يمكنك تصدير نسخة احتياطية إلى ملف أو مجلد تختاره عبر منتقي ملفات النظام، مشفرة بكلمة مرور (AES-256-GCM) أو غير مشفرة باختيارك مع تحذير. والنسخة الاحتياطية غير المشفرة قابلة للقراءة من أي شخص يحصل على الملف، بما في ذلك أي مرفقات صريحة لم تُهاجَر بعد لملاحظات مقفلة؛ أما مرفقات الملاحظات المقفلة المشفرة أصلًا فتبقى مشفرة داخلها.</p>
+      <h2>6. Google Drive</h2>
+      <p>عندما تفعّله اختياريًا، يطلب التطبيق صلاحية drive.appdata فقط لرفع أرشيف نسخة احتياطية مشفر بكلمة مرور وتنزيله ودمجه؛ وليس هذا مزامنة حية. ويُحفظ اسم حسابك في Google وبريده على جهازك لإظهار حالة الربط، ويبقى رمز الوصول في الذاكرة أثناء الجلسة فقط. ويمكنك حذف النسخة الاحتياطية البعيدة داخل التطبيق، وفكّ ربط الحساب، وإلغاء وصول التطبيق بالكامل من إعدادات حسابك في Google.</p>
+      <h2>7. WebDAV</h2>
+      <p>عندما تُدخل خادم WebDAV الخاص بك، تُرسل النسخة الاحتياطية المشفرة عبر HTTPS فقط إلى العنوان الذي تحدّده، وتُحفظ بيانات اعتمادك مشفرة على جهازك. والخادم وسياسة خصوصيته مسؤوليتك ومسؤولية مقدّم الخدمة لديك.</p>
+      <h2>8. الذكاء الاصطناعي بمفتاحك الخاص</h2>
+      <p>ميزات الذكاء الاصطناعي اختيارية وتعمل بمفتاح API الخاص بك لدى Google Gemini أو OpenAI. وعندما تستخدمها، يُرسل النص اللازم للطلب (كعنوان مهمة أو وصفها) إلى المقدّم الذي اخترته وفق سياسة خصوصيته، وبموافقتك داخل التطبيق. ولا يُرسل محتوى الملاحظات المقفلة المشفر. ويُحفظ مفتاحك مشفرًا على جهازك ولا يصل إلى المطوّر أبدًا.</p>
+      <h2>9. الأطفال</h2>
+      <p>خُطى تطبيق إنتاجية عام غير موجّه للأطفال دون 13 عامًا، ولا يجمع عن علم بيانات من الأطفال. وإن كنت وليّ أمر وتعتقد أن طفلك أدخل بيانات في التطبيق، فالبيانات محلية على الجهاز ويمكن حذفها داخل التطبيق أو بإلغاء تثبيته؛ وتواصل معنا لأي سؤال.</p>
+      <h2>10. حذف بياناتك والتحكم فيها</h2>
+      <p>الحذف النهائي لمهمة أو ملاحظة، أو إفراغ المهملات، يحذف مرفقاتها من الجهاز ما لم تكن مستخدمة في مكان آخر. وإلغاء تثبيت التطبيق يحذف بياناته المحلية. أما النسخ الاحتياطية البعيدة على Drive أو WebDAV أو في مجلدك فتبقى حتى تحذفها في التطبيق أو لدى المقدّم، وإلغاء وصول Drive من حسابك في Google يوقف أي وصول مستقبلي. التواصل: <a href="mailto:khuta.app1@gmail.com" dir="ltr">khuta.app1@gmail.com</a>.</p>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var sections = { ar: document.getElementById('lang-ar'), en: document.getElementById('lang-en') };
+      var buttons = { ar: document.getElementById('btn-ar'), en: document.getElementById('btn-en') };
+      function show(lang, updateHash) {
+        if (lang !== 'ar' && lang !== 'en') lang = 'en';
+        sections.ar.hidden = lang !== 'ar';
+        sections.en.hidden = lang !== 'en';
+        buttons.ar.setAttribute('aria-pressed', String(lang === 'ar'));
+        buttons.en.setAttribute('aria-pressed', String(lang === 'en'));
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        document.title = lang === 'ar' ? 'سياسة الخصوصية — خُطى' : 'Privacy Policy — Khuta';
+        if (updateHash && location.hash !== '#' + lang) {
+          history.replaceState(null, '', '#' + lang);
+        }
+      }
+      function fromHash() {
+        if (location.hash === '#ar') return 'ar';
+        if (location.hash === '#en') return 'en';
+        return null;
+      }
+      buttons.ar.addEventListener('click', function () { show('ar', true); });
+      buttons.en.addEventListener('click', function () { show('en', true); });
+      window.addEventListener('hashchange', function () {
+        var lang = fromHash();
+        if (lang) show(lang, false);
+      });
+      var initial = fromHash();
+      if (!initial) {
+        var browserLang = (navigator.language || '').toLowerCase();
+        initial = browserLang.indexOf('ar') === 0 ? 'ar' : 'en';
+      }
+      show(initial, false);
+    })();
+  </script>
+</body>
+</html>
